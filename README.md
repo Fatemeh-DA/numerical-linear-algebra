@@ -19,7 +19,20 @@ A collection of implementations of fundamental numerical linear algebra algorith
 ## Repository Structure
 
 ```text
-eigenvalue/
-gaussian_elimination/
-jacobi_method/
-sor_method/
+numerical-linear-algebra/
+│
+├── .gitignore
+├── README.md
+├── requirements.txt
+│
+├── eigenvalue/
+│   └── eigenvalue.ipynb
+│
+├── gaussian_elimination/
+│   └── gaussian_elimination.ipynb
+│
+├── jacobi_method/
+│   └── jacobi_method.ipynb
+│
+└── sor_method/
+    └── sor_method.ipynb
