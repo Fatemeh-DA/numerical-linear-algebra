@@ -36,3 +36,12 @@ numerical-linear-algebra/
 │
 └── sor_method/
     └── sor_method.ipynb
+```
+
+## Installation
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
